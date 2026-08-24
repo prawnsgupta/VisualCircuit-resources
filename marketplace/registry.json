@@ -27,6 +27,19 @@
         "laser"
       ],
       "url": "https://raw.githubusercontent.com/JdeRobot/VisualCircuit-resources/main/custom_blocks/Obstable_Avoidance_Block.vc3"
+    },
+    {
+      "id": "Laser_Mapping_block",
+      "name": "Laser_Mapping_block",
+      "author": "JdeRobot ",
+      "version": "1.0.0",
+      "description": "This is laser mapping block ",
+      "category": "Control Systems",
+      "tags": [
+        "laser",
+        "cmd_vel"
+      ],
+      "url": "https://raw.githubusercontent.com/JdeRobot/VisualCircuit-resources/main/custom_blocks/Laser_Mapping_block.vc3"
     }
   ]
 }
