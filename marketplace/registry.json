@@ -15,6 +15,18 @@
         "opencv"
       ],
       "url": "https://raw.githubusercontent.com/JdeRobot/VisualCircuit-resources/main/custom_blocks/HandGestureDetector.vc3"
+    },
+    {
+      "id": "Obstable_Avoidance_Block",
+      "name": "Obstable_Avoidance_Block",
+      "author": "Jderobot",
+      "version": "1.0.0",
+      "description": "Obstacle Avoidance block for the proper navigation on the track",
+      "category": "Laser, Autonomous",
+      "tags": [
+        "laser"
+      ],
+      "url": "https://raw.githubusercontent.com/JdeRobot/VisualCircuit-resources/main/custom_blocks/Obstable_Avoidance_Block.vc3"
     }
   ]
 }
